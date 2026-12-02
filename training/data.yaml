@@ -1,0 +1,8 @@
+path: dataset
+train: images/train
+val: images/val
+names:
+  0: carton
+  1: material
+  2: package
+  3: wrapping

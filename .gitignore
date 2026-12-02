@@ -1,0 +1,5 @@
+.codex/
+DESIGN.md
+__pycache__/
+*.pyc
+*.cache

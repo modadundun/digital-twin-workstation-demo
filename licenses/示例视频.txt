@@ -1,0 +1,17 @@
+示例视频采用 Pexels License。
+https://www.pexels.com/license/
+
+放置：Ketut Subiyanto
+https://www.pexels.com/video/a-person-placing-the-cup-of-coffee-on-the-table-4377786/
+缩放为960×540，无声。
+
+拿取：Ludovic Delot
+https://www.pexels.com/video/a-person-lifting-a-cup-of-coffee-16235073/
+中心区域裁切为正方形，缩放为720×720、25fps，并以原速度的2/3慢放，无声。
+
+人体姿态示例沿用 TensorFlow.js 官方测试视频及原许可。
+
+工位视频：用户提供的“视频素材.zip”。
+山东入口使用1.mp4；上海入口使用2.mp4的4–13.5秒。入口企业名称仅用于演示分组，不是视频来源单位的认定。
+保持原始纵横比，宽568px、20fps、H.264、无声，随便携版提供。
+assets/equipment/shandong、shanghai中的目标模板分别裁切自对应片段的实际设备/工具区域；山东片段含多角度模板，供本地模板匹配使用。
